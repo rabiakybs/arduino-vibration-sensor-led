@@ -58,7 +58,8 @@ void loop() {
 * Shock detection systems
 * Anti-tamper devices
 * Simple vibration alarms
-* Learning basic Arduino sensor usage
+* Learning basic Arduino sensor usage![4f3610f8-f1d1-4795-89c1-fe3bddc0ea96](https://github.com/user-attachments/assets/9772912b-1ddf-4fb3-8fb3-1799795b9e2d)
+
 
 ## Author
 
